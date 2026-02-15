@@ -1,0 +1,1 @@
+# AI Surveillance Critique\n\nAI Surveillance Critique - Evidence-based systemic critique.\n\nKeywords: ai, surveillance, critique\n\nView full investigation: https://ai-labor-truth.manus.space
